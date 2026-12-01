@@ -1,25 +1,24 @@
 {
   "schema": "btc_terminal_macro",
   "version": 1,
-  "updatedAt": "2026-11-30T04:24:13Z",
+  "updatedAt": "2026-12-01T12:00:32Z",
   "source": "farside.co.uk/btc",
   "etfFlows": {
     "totals": {
-      "today": -389.0,
-      "sum7d": -3256.1,
-      "sum30d": -4271.1,
-      "sumYtd": -4271.1
+      "today": 0.0,
+      "sum7d": -2741.2,
+      "sum30d": -4385.8,
+      "sumYtd": -4385.8
     },
     "byEtf": [
       {
         "ticker": "IBIT",
         "name": "BlackRock iShares",
-        "today": -327.2,
-        "sum7d": -2576.0,
-        "sum30d": -3326.0,
-        "sumYtd": -3326.0,
+        "today": 0.0,
+        "sum7d": -2296.2,
+        "sum30d": -3466.3,
+        "sumYtd": -3466.3,
         "history30d": [
-          -269.7,
           -203.8,
           -143.5,
           76.5,
@@ -30,18 +29,19 @@
           -509.3,
           -175.3,
           -329.7,
-          -327.2
+          -327.2,
+          -410.0,
+          0.0
         ]
       },
       {
         "ticker": "FBTC",
         "name": "Fidelity Wise Origin",
-        "today": -20.8,
-        "sum7d": -245.6,
+        "today": 0.0,
+        "sum7d": -130.4,
         "sum30d": -331.4,
         "sumYtd": -331.4,
         "history30d": [
-          0.0,
           -32.6,
           -41.9,
           -11.3,
@@ -52,18 +52,19 @@
           13.3,
           -44.0,
           -6.5,
-          -20.8
+          -20.8,
+          0.0,
+          0.0
         ]
       },
       {
         "ticker": "BITB",
         "name": "Bitwise Bitcoin",
-        "today": -12.3,
-        "sum7d": -97.0,
+        "today": 0.0,
+        "sum7d": -60.4,
         "sum30d": -123.4,
         "sumYtd": -123.4,
         "history30d": [
-          0.0,
           -26.4,
           0.0,
           0.0,
@@ -74,18 +75,19 @@
           -12.6,
           -10.3,
           -18.2,
-          -12.3
+          -12.3,
+          0.0,
+          0.0
         ]
       },
       {
         "ticker": "ARKB",
         "name": "ARK 21Shares",
-        "today": -5.7,
-        "sum7d": -87.0,
-        "sum30d": -122.9,
-        "sumYtd": -122.9,
+        "today": 0.0,
+        "sum7d": -49.9,
+        "sum30d": -136.4,
+        "sumYtd": -136.4,
         "history30d": [
-          0.0,
           -18.5,
           0.0,
           -4.3,
@@ -96,7 +98,9 @@
           0.0,
           -15.8,
           -14.9,
-          -5.7
+          -5.7,
+          -13.5,
+          0.0
         ]
       },
       {
@@ -109,8 +113,9 @@
         "history30d": [
           0.0,
           0.0,
-          0.0,
           -6.5,
+          0.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -131,7 +136,6 @@
         "history30d": [
           0.0,
           0.0,
-          0.0,
           -3.8,
           0.0,
           0.0,
@@ -139,6 +143,8 @@
           -1.7,
           0.0,
           6.9,
+          0.0,
+          0.0,
           0.0,
           0.0
         ]
@@ -154,8 +160,9 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           -3.6,
+          0.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -169,11 +176,10 @@
         "ticker": "HODL",
         "name": "VanEck",
         "today": 0.0,
-        "sum7d": -11.5,
+        "sum7d": -9.7,
         "sum30d": -17.6,
         "sumYtd": -17.6,
         "history30d": [
-          0.0,
           -6.1,
           0.0,
           0.0,
@@ -184,6 +190,8 @@
           0.0,
           0.0,
           -9.7,
+          0.0,
+          0.0,
           0.0
         ]
       },
@@ -191,11 +199,10 @@
         "ticker": "BTCW",
         "name": "WisdomTree",
         "today": 0.0,
-        "sum7d": 0.3,
+        "sum7d": 0.0,
         "sum30d": 0.3,
         "sumYtd": 0.3,
         "history30d": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -206,18 +213,19 @@
           0.0,
           0.0,
           0.0,
+          0.0,
+          0.0,
           0.0
         ]
       },
       {
         "ticker": "GBTC",
         "name": "Grayscale Trust",
-        "today": -23.0,
-        "sum7d": -103.9,
-        "sum30d": -195.3,
-        "sumYtd": -195.3,
+        "today": 0.0,
+        "sum7d": -69.7,
+        "sum30d": -156.2,
+        "sumYtd": -156.2,
         "history30d": [
-          -39.1,
           0.0,
           0.0,
           -34.6,
@@ -228,18 +236,19 @@
           0.0,
           0.0,
           -13.9,
-          -23.0
+          -23.0,
+          0.0,
+          0.0
         ]
       },
       {
         "ticker": "BTC",
         "name": "Grayscale Mini Trust",
         "today": 0.0,
-        "sum7d": -140.6,
+        "sum7d": -130.1,
         "sum30d": -146.1,
         "sumYtd": -146.1,
         "history30d": [
-          0.0,
           0.0,
           0.0,
           -6.6,
@@ -250,34 +259,22 @@
           -61.1,
           4.0,
           -60.1,
+          0.0,
+          0.0,
           0.0
         ]
       }
     ],
     "signal": {
       "consecutivePositiveDays": 0,
-      "consecutiveNegativeDays": 8,
-      "interpretation": "INSTITUTIONAL_BEAR",
-      "score": -0.5,
-      "todayTotal": -389.0,
-      "weekTotal": -3256.1
+      "consecutiveNegativeDays": 0,
+      "interpretation": "MILD_OUTFLOW",
+      "score": -0.1,
+      "todayTotal": 0.0,
+      "weekTotal": -2741.2
     },
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-12-01",
     "history": [
-      {
-        "date": "2026-11-11",
-        "IBIT": -269.7,
-        "FBTC": 0.0,
-        "BITB": 0.0,
-        "ARKB": 0.0,
-        "BTCO": 0.0,
-        "EZBC": 0.0,
-        "BRRR": 0.0,
-        "HODL": 0.0,
-        "BTCW": 0.0,
-        "GBTC": -39.1,
-        "BTC": 0.0
-      },
       {
         "date": "2026-11-12",
         "IBIT": -203.8,
@@ -430,6 +427,34 @@
         "HODL": 0.0,
         "BTCW": 0.0,
         "GBTC": -23.0,
+        "BTC": 0.0
+      },
+      {
+        "date": "2026-11-30",
+        "IBIT": -410.0,
+        "FBTC": 0.0,
+        "BITB": 0.0,
+        "ARKB": -13.5,
+        "BTCO": 0.0,
+        "EZBC": 0.0,
+        "BRRR": 0.0,
+        "HODL": 0.0,
+        "BTCW": 0.0,
+        "GBTC": 0.0,
+        "BTC": 0.0
+      },
+      {
+        "date": "2026-12-01",
+        "IBIT": 0.0,
+        "FBTC": 0.0,
+        "BITB": 0.0,
+        "ARKB": 0.0,
+        "BTCO": 0.0,
+        "EZBC": 0.0,
+        "BRRR": 0.0,
+        "HODL": 0.0,
+        "BTCW": 0.0,
+        "GBTC": 0.0,
         "BTC": 0.0
       }
     ]
