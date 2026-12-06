@@ -1,25 +1,24 @@
 {
   "schema": "btc_terminal_macro",
   "version": 1,
-  "updatedAt": "2026-12-05T04:37:19Z",
+  "updatedAt": "2026-12-06T04:09:12Z",
   "source": "farside.co.uk/btc",
   "etfFlows": {
     "totals": {
-      "today": -10.8,
-      "sum7d": -2125.8,
-      "sum30d": -4773.3,
-      "sumYtd": -4773.3
+      "today": -539.2,
+      "sum7d": -2654.2,
+      "sum30d": -5311.1,
+      "sumYtd": -5311.1
     },
     "byEtf": [
       {
         "ticker": "IBIT",
         "name": "BlackRock iShares",
-        "today": 0.0,
-        "sum7d": -1664.2,
-        "sum30d": -3716.3,
-        "sumYtd": -3716.3,
+        "today": -528.4,
+        "sum7d": -2192.6,
+        "sum30d": -4321.2,
+        "sumYtd": -4321.2,
         "history30d": [
-          76.5,
           -209.5,
           -148.7,
           -541.1,
@@ -32,7 +31,7 @@
           -398.4,
           221.5,
           -420.4,
-          0.0
+          -528.4
         ]
       },
       {
@@ -40,10 +39,9 @@
         "name": "Fidelity Wise Origin",
         "today": 0.0,
         "sum7d": -226.8,
-        "sum30d": -456.4,
-        "sumYtd": -456.4,
+        "sum30d": -445.1,
+        "sumYtd": -445.1,
         "history30d": [
-          -11.3,
           0.0,
           -69.3,
           -45.9,
@@ -68,7 +66,6 @@
         "sumYtd": -149.8,
         "history30d": [
           0.0,
-          0.0,
           -36.6,
           0.0,
           -7.0,
@@ -88,10 +85,9 @@
         "name": "ARK 21Shares",
         "today": 6.7,
         "sum7d": -32.2,
-        "sum30d": -116.0,
-        "sumYtd": -116.0,
+        "sum30d": -111.7,
+        "sumYtd": -111.7,
         "history30d": [
-          -4.3,
           -13.1,
           -19.3,
           -31.3,
@@ -112,10 +108,9 @@
         "name": "Invesco Galaxy",
         "today": 0.0,
         "sum7d": 0.0,
-        "sum30d": -6.5,
-        "sumYtd": -6.5,
+        "sum30d": 0.0,
+        "sumYtd": 0.0,
         "history30d": [
-          -6.5,
           0.0,
           0.0,
           0.0,
@@ -136,10 +131,9 @@
         "name": "Franklin",
         "today": 0.0,
         "sum7d": -3.0,
-        "sum30d": -1.6,
-        "sumYtd": -1.6,
+        "sum30d": 2.2,
+        "sumYtd": 2.2,
         "history30d": [
-          -3.8,
           0.0,
           0.0,
           0.0,
@@ -163,7 +157,6 @@
         "sum30d": -3.6,
         "sumYtd": -3.6,
         "history30d": [
-          0.0,
           -3.6,
           0.0,
           0.0,
@@ -187,7 +180,6 @@
         "sum30d": -11.5,
         "sumYtd": -11.5,
         "history30d": [
-          0.0,
           0.0,
           -1.8,
           0.0,
@@ -213,7 +205,6 @@
         "history30d": [
           0.0,
           0.0,
-          0.0,
           0.3,
           0.0,
           0.0,
@@ -232,10 +223,9 @@
         "name": "Grayscale Trust",
         "today": -11.3,
         "sum7d": -65.7,
-        "sum30d": -185.0,
-        "sumYtd": -185.0,
+        "sum30d": -150.4,
+        "sumYtd": -150.4,
         "history30d": [
-          -34.6,
           -17.7,
           -20.3,
           -13.9,
@@ -256,10 +246,9 @@
         "name": "Grayscale Mini Trust",
         "today": 4.3,
         "sum7d": -40.9,
-        "sum30d": -126.9,
-        "sumYtd": -126.9,
+        "sum30d": -120.3,
+        "sumYtd": -120.3,
         "history30d": [
-          -6.6,
           1.1,
           -10.5,
           0.0,
@@ -281,25 +270,11 @@
       "consecutiveNegativeDays": 2,
       "interpretation": "MILD_OUTFLOW",
       "score": -0.1,
-      "todayTotal": -10.8,
-      "weekTotal": -2125.8
+      "todayTotal": -539.2,
+      "weekTotal": -2654.2
     },
     "lastDate": "2026-12-04",
     "history": [
-      {
-        "date": "2026-11-16",
-        "IBIT": 76.5,
-        "FBTC": -11.3,
-        "BITB": 0.0,
-        "ARKB": -4.3,
-        "BTCO": -6.5,
-        "EZBC": -3.8,
-        "BRRR": 0.0,
-        "HODL": 0.0,
-        "BTCW": 0.0,
-        "GBTC": -34.6,
-        "BTC": -6.6
-      },
       {
         "date": "2026-11-17",
         "IBIT": -209.5,
@@ -470,7 +445,7 @@
       },
       {
         "date": "2026-12-04",
-        "IBIT": 0.0,
+        "IBIT": -528.4,
         "FBTC": 0.0,
         "BITB": -10.5,
         "ARKB": 6.7,
