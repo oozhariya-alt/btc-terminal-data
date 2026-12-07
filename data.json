@@ -985,13 +985,9 @@
       ]
     },
     "dxy": {
-      "value": 104.94,
-      "change_30d_pct": 6.18,
+      "value": 105.05,
+      "change_30d_pct": 6.28,
       "series60d": [
-        {
-          "date": "2026-09-11",
-          "close": 99.12
-        },
         {
           "date": "2026-09-14",
           "close": 99.46
@@ -1227,17 +1223,17 @@
         {
           "date": "2026-12-04",
           "close": 104.9
+        },
+        {
+          "date": "2026-12-07",
+          "close": 105.046
         }
       ]
     },
     "gold": {
-      "value": 3783.3,
-      "change_30d_pct": -14.77,
+      "value": 3793.6,
+      "change_30d_pct": -14.54,
       "series60d": [
-        {
-          "date": "2026-09-11",
-          "close": 4408.8999
-        },
         {
           "date": "2026-09-14",
           "close": 4351.8999
@@ -1473,21 +1469,21 @@
         {
           "date": "2026-12-04",
           "close": 3783.3
+        },
+        {
+          "date": "2026-12-07",
+          "close": 3793.6001
         }
       ]
     },
     "silver": {
-      "value": 46.12,
-      "change_30d_pct": -10.96
+      "value": 46.11,
+      "change_30d_pct": -10.99
     },
     "oil": {
-      "value": 83.15,
-      "change_30d_pct": -10.62,
+      "value": 84.24,
+      "change_30d_pct": -9.45,
       "series60d": [
-        {
-          "date": "2026-09-11",
-          "close": 100.05
-        },
         {
           "date": "2026-09-14",
           "close": 101.39
@@ -1723,24 +1719,28 @@
         {
           "date": "2026-12-04",
           "close": 83.15
+        },
+        {
+          "date": "2026-12-07",
+          "close": 84.24
         }
       ]
     },
     "copper": {
-      "value": 5.66,
-      "change_30d_pct": -9.05
+      "value": 5.6,
+      "change_30d_pct": -9.99
     },
     "platinum": {
-      "value": 1349.6,
-      "change_30d_pct": -12.26
+      "value": 1370.1,
+      "change_30d_pct": -10.93
     },
     "palladium": {
-      "value": 967.0,
-      "change_30d_pct": -4.64
+      "value": 975.0,
+      "change_30d_pct": -3.86
     },
     "natgas": {
-      "value": 3.58,
-      "change_30d_pct": 19.55
+      "value": 3.52,
+      "change_30d_pct": 17.51
     },
     "ibit": {
       "value": 27.55,
@@ -1775,8 +1775,8 @@
       "change_30d_pct": 0.25
     },
     "btc_fut": {
-      "value": 46740.0,
-      "change_30d_pct": -38.46
+      "value": 47355.0,
+      "change_30d_pct": -37.65
     },
     "fed_rate": {
       "value": 3.89,
@@ -1791,50 +1791,50 @@
   },
   "cg": {
     "btc": {
-      "price": 46575.0,
+      "price": 47283.0,
       "ath": 126080.0,
       "ath_date": "2025-10-06T10:57:42.000Z",
-      "ath_change_pct": -63.05908,
+      "ath_change_pct": -62.49785,
       "atl": 67.81,
-      "mcap": 936962586843.0,
+      "mcap": 951640035500.0,
       "supply": 20119925.0,
       "total_supply": 20119925.0,
       "max_supply": 21000000.0,
-      "fdv": 936962586843.0,
-      "vol_24h": 46891802788.0,
-      "change_24h_pct": 7.68635,
-      "change_7d_pct": -22.63806,
-      "change_30d_pct": -38.55577,
-      "change_1y_pct": -47.9927
+      "fdv": 951640035500.0,
+      "vol_24h": 47268071060.0,
+      "change_24h_pct": 8.34928,
+      "change_7d_pct": -21.71884,
+      "change_30d_pct": -37.76418,
+      "change_1y_pct": -47.22479
     },
     "eth": {
-      "price": 1445.45,
+      "price": 1473.26,
       "ath": 4946.05,
       "ath_date": "2025-08-24T11:21:03.000Z",
-      "ath_change_pct": -70.7756,
+      "ath_change_pct": -70.21342,
       "atl": 0.432979,
-      "mcap": 176728705180.0,
-      "supply": 122279247.45560206,
-      "total_supply": 122279247.45560206,
+      "mcap": 180153187694.0,
+      "supply": 122282198.38264152,
+      "total_supply": 122282198.38264152,
       "max_supply": null,
-      "fdv": 176728705180.0,
-      "vol_24h": 16572661507.0,
-      "change_24h_pct": 9.1238,
-      "change_7d_pct": -13.15347,
-      "change_30d_pct": -35.0981,
-      "change_1y_pct": -52.45368
+      "fdv": 180153187694.0,
+      "vol_24h": 16413331307.0,
+      "change_24h_pct": 7.27669,
+      "change_7d_pct": -11.85267,
+      "change_30d_pct": -34.37529,
+      "change_1y_pct": -51.73324
     },
     "global": {
-      "total_mcap": 1706866181166.759,
-      "total_volume": 99672087529.17746,
-      "btc_dominance": 54.63921101820336,
-      "eth_dominance": 10.31227896050272,
-      "active_cryptos": 21011,
-      "mcap_change_24h_pct": 1.6375396572065892
+      "total_mcap": 1753928426962.0466,
+      "total_volume": 98710235652.9323,
+      "btc_dominance": 54.00929101760249,
+      "eth_dominance": 10.219837652395833,
+      "active_cryptos": 21010,
+      "mcap_change_24h_pct": 2.7802217784435896
     },
     "treasury": {
       "total_holdings_btc": 1282958.2192943657,
-      "total_value_usd": 59753870454.88429,
+      "total_value_usd": 60507586485.52981,
       "market_cap_dominance": 6.11,
       "companies_count": 181
     },
@@ -1842,224 +1842,224 @@
       {
         "id": "smart-contract-platform",
         "name": "Smart Contract Platform",
-        "mcap": 1392184523231.949,
-        "change_24h_pct": 7.961963398643826,
-        "volume_24h": 79907455829.4096
+        "mcap": 1409582061997.1147,
+        "change_24h_pct": 7.468180116399335,
+        "volume_24h": 78826551978.35387
       },
       {
         "id": "layer-1",
         "name": "Layer 1 (L1)",
-        "mcap": 1371078853729.438,
-        "change_24h_pct": 7.937683057376048,
-        "volume_24h": 77271286993.8314
+        "mcap": 1388370182015.4653,
+        "change_24h_pct": 7.474574846523824,
+        "volume_24h": 76571463135.7175
       },
       {
         "id": "proof-of-work-pow",
         "name": "Proof of Work (PoW)",
-        "mcap": 974943943878.4985,
-        "change_24h_pct": 7.835262099407321,
-        "volume_24h": 49264028157.34193
+        "mcap": 988699696333.3531,
+        "change_24h_pct": 8.084646361520079,
+        "volume_24h": 49487259885.23369
       },
       {
         "id": "world-liberty-financial-portfolio",
         "name": "World Liberty Financial Portfolio",
-        "mcap": 458665291988.18,
-        "change_24h_pct": 3.897363417866897,
-        "volume_24h": 97941772396.27397
+        "mcap": 462041289797.29865,
+        "change_24h_pct": 3.13980192953204,
+        "volume_24h": 97004386569.66745
       },
       {
         "id": "proof-of-stake-pos",
         "name": "Proof of Stake (PoS)",
-        "mcap": 337783661008.83936,
-        "change_24h_pct": 8.59560777946205,
-        "volume_24h": 25649237649.889046
+        "mcap": 341021005505.18823,
+        "change_24h_pct": 6.2913802750351895,
+        "volume_24h": 24804663399.803715
       },
       {
         "id": "stablecoins",
         "name": "Stablecoins",
-        "mcap": 277749752708.7713,
-        "change_24h_pct": 0.19553430707490083,
-        "volume_24h": 81738052704.41086
+        "mcap": 277874029138.92487,
+        "change_24h_pct": 0.1532182630569856,
+        "volume_24h": 81202634676.32649
       },
       {
         "id": "usd-stablecoin",
         "name": "USD Stablecoin",
-        "mcap": 274626997136.60898,
-        "change_24h_pct": 0.12240719073279854,
-        "volume_24h": 81632620423.3266
+        "mcap": 274745325739.6353,
+        "change_24h_pct": 0.15136588993675837,
+        "volume_24h": 81091141623.22673
       },
       {
         "id": "fiat-backed-stablecoin",
         "name": "Fiat-backed Stablecoin",
-        "mcap": 266246048193.01694,
-        "change_24h_pct": 0.20749562293843082,
-        "volume_24h": 80265919052.83351
+        "mcap": 266353296913.59225,
+        "change_24h_pct": 0.157823376419413,
+        "volume_24h": 79854779037.46063
       },
       {
         "id": "made-in-usa",
         "name": "Made in USA",
-        "mcap": 250640224302.7268,
-        "change_24h_pct": 4.143765406821685,
-        "volume_24h": 27641732046.80534
+        "mcap": 249491512954.45477,
+        "change_24h_pct": 2.161395004318684,
+        "volume_24h": 26995035049.061802
       },
       {
         "id": "exchange-based-tokens",
         "name": "Exchange-based Tokens",
-        "mcap": 105400713211.62555,
-        "change_24h_pct": 7.433578823193505,
-        "volume_24h": 3156860967.7704287
+        "mcap": 105778747172.89055,
+        "change_24h_pct": 5.443161006046505,
+        "volume_24h": 3138219609.1760683
       },
       {
         "id": "base-native",
         "name": "Base Native",
-        "mcap": 98790067915.75078,
-        "change_24h_pct": 1.251326066617928,
-        "volume_24h": 17749928735.95724
+        "mcap": 98942717355.96866,
+        "change_24h_pct": 1.073120950373156,
+        "volume_24h": 17860236805.765766
       },
       {
         "id": "alleged-sec-securities",
         "name": "Alleged SEC Securities",
-        "mcap": 95532822642.25519,
-        "change_24h_pct": 7.066188476598574,
-        "volume_24h": 2104369525.9735234
+        "mcap": 95686704008.60023,
+        "change_24h_pct": 5.283242125946075,
+        "volume_24h": 2027527144.7760434
       },
       {
         "id": "made-in-china",
         "name": "Made in China",
-        "mcap": 94122932808.70549,
-        "change_24h_pct": 6.936515561148887,
-        "volume_24h": 1582069734.7876916
+        "mcap": 94447616939.58926,
+        "change_24h_pct": 5.288431961770721,
+        "volume_24h": 1476046805.591142
       },
       {
         "id": "centralized-exchange-token-cex",
         "name": "Centralized Exchange (CEX) Token",
-        "mcap": 82678585781.94957,
-        "change_24h_pct": 7.746373372649247,
-        "volume_24h": 1341755842.468004
+        "mcap": 83101138213.27052,
+        "change_24h_pct": 5.865840149402243,
+        "volume_24h": 1282866116.132847
       },
       {
         "id": "genius-act-compliant-stablecoin",
         "name": "GENIUS Act Compliant Stablecoin",
-        "mcap": 71346449154.82716,
-        "change_24h_pct": 0.06033709208927034,
-        "volume_24h": 15122338854.786406
+        "mcap": 71422118630.6584,
+        "change_24h_pct": 0.13378634346700125,
+        "volume_24h": 15248692121.396816
       },
       {
         "id": "mica-compliant-stablecoin",
         "name": "MiCA-Compliant Stablecoin",
-        "mcap": 69592846621.64609,
-        "change_24h_pct": 0.06824060015725386,
-        "volume_24h": 15156793140.231468
+        "mcap": 69615579951.7835,
+        "change_24h_pct": 0.06519171672614789,
+        "volume_24h": 15285754677.31453
       },
       {
         "id": "real-world-assets-rwa",
         "name": "Real World Assets (RWA)",
-        "mcap": 69148770822.763,
-        "change_24h_pct": 2.7897879766466547,
-        "volume_24h": 2050305828.3473835
-      },
-      {
-        "id": "tokenized-products",
-        "name": "Tokenized Assets",
-        "mcap": 51330504247.52207,
-        "change_24h_pct": 1.7478349811283684,
-        "volume_24h": 921448824.9590424
+        "mcap": 68105379947.7923,
+        "change_24h_pct": -0.29459143015846095,
+        "volume_24h": 2133752109.9947867
       },
       {
         "id": "decentralized-finance-defi",
         "name": "Decentralized Finance (DeFi)",
-        "mcap": 50539758764.38905,
-        "change_24h_pct": 6.579678404256807,
-        "volume_24h": 3759894707.324761
+        "mcap": 50376864821.17758,
+        "change_24h_pct": 4.280252998988086,
+        "volume_24h": 3767644547.506518
+      },
+      {
+        "id": "tokenized-products",
+        "name": "Tokenized Assets",
+        "mcap": 50236906573.60206,
+        "change_24h_pct": -1.9556338385207743,
+        "volume_24h": 1118596569.8985903
       },
       {
         "id": "coinlist-launchpad",
         "name": "CoinList Launchpad",
-        "mcap": 45418270008.71209,
-        "change_24h_pct": 9.12955109448973,
-        "volume_24h": 5795391924.451264
+        "mcap": 45149972308.80673,
+        "change_24h_pct": 4.499671273094749,
+        "volume_24h": 5233517596.20308
       },
       {
         "id": "privacy",
         "name": "Privacy",
-        "mcap": 35455445057.35191,
-        "change_24h_pct": 5.60676286716898,
-        "volume_24h": 3142606907.936059
+        "mcap": 35117469246.14048,
+        "change_24h_pct": 4.082188448425899,
+        "volume_24h": 2791271647.726922
       },
       {
         "id": "governance",
         "name": "Governance",
-        "mcap": 31458592318.993492,
-        "change_24h_pct": 7.042063403735487,
-        "volume_24h": 2569467509.5020494
+        "mcap": 31180378175.83206,
+        "change_24h_pct": 3.73340592335157,
+        "volume_24h": 2543121382.248397
       },
       {
         "id": "tokenized-private-credit",
         "name": "Tokenized Private Credit",
-        "mcap": 29560556825.687954,
-        "change_24h_pct": 2.5706005539234513,
-        "volume_24h": 299614.460878504
+        "mcap": 28361238416.80611,
+        "change_24h_pct": -3.9449255727267105,
+        "volume_24h": 52173.31489807248
       },
       {
         "id": "decentralized-exchange",
         "name": "Decentralized Exchange (DEX)",
-        "mcap": 23773038879.981567,
-        "change_24h_pct": 6.185130919817847,
-        "volume_24h": 1905070000.0189056
+        "mcap": 23731829363.986988,
+        "change_24h_pct": 3.9162568493619383,
+        "volume_24h": 1942478272.4853005
       },
       {
         "id": "quantum-resistant",
         "name": "Quantum-Resistant",
-        "mcap": 22738837979.91394,
-        "change_24h_pct": 3.114950462184828,
-        "volume_24h": 3049517033.677913
+        "mcap": 22007159182.28766,
+        "change_24h_pct": 0.2056547188665939,
+        "volume_24h": 2640888849.546806
       },
       {
         "id": "privacy-coins",
         "name": "Privacy Coins",
-        "mcap": 20242013647.21935,
-        "change_24h_pct": 5.154180872889315,
-        "volume_24h": 1074147199.788631
+        "mcap": 19943105509.434555,
+        "change_24h_pct": 4.868006751046181,
+        "volume_24h": 1019520765.3336307
       },
       {
         "id": "decentralized-perpetuals",
         "name": "Perpetuals",
-        "mcap": 18878304541.887306,
-        "change_24h_pct": 6.12379557380738,
-        "volume_24h": 1332539173.7424364
+        "mcap": 18789510590.4085,
+        "change_24h_pct": 3.4127019373445546,
+        "volume_24h": 1352675579.2463186
       },
       {
         "id": "meme-token",
         "name": "Meme",
-        "mcap": 17480110609.592216,
-        "change_24h_pct": 10.508508716305707,
-        "volume_24h": 2099014808.0119781
-      },
-      {
-        "id": "zero-knowledge-zk",
-        "name": "Zero Knowledge (ZK)",
-        "mcap": 17355878177.332584,
-        "change_24h_pct": 1.9348111183461998,
-        "volume_24h": 2030428748.6520135
+        "mcap": 17638101191.84633,
+        "change_24h_pct": 8.635456907326263,
+        "volume_24h": 2114763982.1642642
       },
       {
         "id": "infrastructure",
         "name": "Infrastructure",
-        "mcap": 16757762893.896519,
-        "change_24h_pct": 6.497522087349922,
-        "volume_24h": 1830313323.1043267
+        "mcap": 16900108502.272993,
+        "change_24h_pct": 4.63009376465732,
+        "volume_24h": 1640501209.379582
+      },
+      {
+        "id": "zero-knowledge-zk",
+        "name": "Zero Knowledge (ZK)",
+        "mcap": 16874879142.525908,
+        "change_24h_pct": -0.3429649453052162,
+        "volume_24h": 1713715171.4171531
       }
     ]
   },
   "onchain": {
-    "mvrv": 1.1281,
-    "date": "2026-11-29",
-    "mvrv_zscore": 0.2194,
+    "mvrv": 1.1282,
+    "date": "2026-11-30",
+    "mvrv_zscore": 0.2192,
     "nupl": 0.1136,
-    "realized_price": 52944.56,
-    "realized_cap": 1043043150981.99,
-    "puell": 0.7146,
-    "sopr": 0.9941
+    "realized_price": 52870.7,
+    "realized_cap": 1040779464397.37,
+    "puell": 0.704,
+    "sopr": 0.9773
   },
-  "updated_at": "2026-12-06T21:13:43.041617+00:00"
+  "updated_at": "2026-12-07T03:07:00.971606+00:00"
 }
