@@ -1,23 +1,23 @@
 {
   "schema": "btc_terminal_macro",
   "version": 1,
-  "updatedAt": "2026-12-25T03:16:53Z",
+  "updatedAt": "2026-12-26T03:15:10Z",
   "source": "farside.co.uk/btc",
   "etfFlows": {
     "totals": {
-      "today": 146.0,
-      "sum7d": -433.7,
-      "sum30d": -378.7,
-      "sumYtd": -378.7
+      "today": 281.7,
+      "sum7d": -298.0,
+      "sum30d": -243.0,
+      "sumYtd": -243.0
     },
     "byEtf": [
       {
         "ticker": "IBIT",
         "name": "BlackRock iShares",
-        "today": 0.0,
-        "sum7d": -173.6,
-        "sum30d": -426.0,
-        "sumYtd": -426.0,
+        "today": 135.7,
+        "sum7d": -37.9,
+        "sum30d": -290.3,
+        "sumYtd": -290.3,
         "history30d": [
           -119.6,
           135.9,
@@ -32,7 +32,7 @@
           -102.0,
           8.3,
           58.7,
-          0.0
+          135.7
         ]
       },
       {
@@ -257,8 +257,8 @@
       "consecutiveNegativeDays": 0,
       "interpretation": "MILD_OUTFLOW",
       "score": -0.1,
-      "todayTotal": 146.0,
-      "weekTotal": -433.7
+      "todayTotal": 281.7,
+      "weekTotal": -298.0
     },
     "lastDate": "2026-12-24",
     "history": [
@@ -433,7 +433,7 @@
       },
       {
         "date": "2026-12-24",
-        "IBIT": 0.0,
+        "IBIT": 135.7,
         "FBTC": 140.8,
         "BITB": 5.2,
         "BTCO": 0.0,
