@@ -1,23 +1,23 @@
 {
   "schema": "btc_terminal_macro",
   "version": 1,
-  "updatedAt": "2027-01-01T03:54:47Z",
+  "updatedAt": "2027-01-02T03:36:04Z",
   "source": "farside.co.uk/btc",
   "etfFlows": {
     "totals": {
-      "today": 0.0,
-      "sum7d": 454.3,
-      "sum30d": -634.0,
-      "sumYtd": -634.0
+      "today": -32.4,
+      "sum7d": 421.9,
+      "sum30d": -666.4,
+      "sumYtd": -666.4
     },
     "byEtf": [
       {
         "ticker": "IBIT",
         "name": "BlackRock iShares",
-        "today": 0.0,
-        "sum7d": 258.0,
-        "sum30d": -277.2,
-        "sumYtd": -277.2,
+        "today": -6.7,
+        "sum7d": 251.3,
+        "sum30d": -283.9,
+        "sumYtd": -283.9,
         "history30d": [
           -153.9,
           -140.7,
@@ -31,16 +31,16 @@
           78.1,
           -14.1,
           -8.7,
-          0.0
+          -6.7
         ]
       },
       {
         "ticker": "FBTC",
         "name": "Fidelity Wise Origin",
-        "today": 0.0,
-        "sum7d": 279.7,
-        "sum30d": -215.8,
-        "sumYtd": -215.8,
+        "today": -25.7,
+        "sum7d": 254.0,
+        "sum30d": -241.5,
+        "sumYtd": -241.5,
         "history30d": [
           -115.4,
           -111.4,
@@ -54,7 +54,7 @@
           67.6,
           13.5,
           56.7,
-          0.0
+          -25.7
         ]
       },
       {
@@ -244,11 +244,11 @@
     ],
     "signal": {
       "consecutivePositiveDays": 0,
-      "consecutiveNegativeDays": 0,
+      "consecutiveNegativeDays": 1,
       "interpretation": "MILD_INFLOW",
       "score": 0.1,
-      "todayTotal": 0.0,
-      "weekTotal": 454.3
+      "todayTotal": -32.4,
+      "weekTotal": 421.9
     },
     "lastDate": "2026-12-31",
     "history": [
@@ -410,8 +410,8 @@
       },
       {
         "date": "2026-12-31",
-        "IBIT": 0.0,
-        "FBTC": 0.0,
+        "IBIT": -6.7,
+        "FBTC": -25.7,
         "BITB": 0.0,
         "BTCO": 0.0,
         "EZBC": 0.0,
